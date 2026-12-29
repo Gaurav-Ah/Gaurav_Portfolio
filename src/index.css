@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #08080a;
+  --bg-card: rgba(18, 18, 21, 0.86);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --orange-core: #ff4d12;
+  --orange-ember: #d93800;
+  --orange-deep: #6e1800;
+  --orange-glow-strength: 1;
+  --orange-gradient: radial-gradient(
+    circle at 48% 36%,
+    #ff5a1a 0%,
+    #a62600 42%,
+    #140907 78%,
+    #08080a 100%
+  );
+  --rim-orange: linear-gradient(90deg, transparent 5%, #ff5a1a 50%, transparent 95%);
+  --text-primary: #f5f5f4;
+  --text-muted: #9a9a9e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #ff4d12;
+    color: #08080a;
+  }
+}
+
+.rim-orange {
+  background: var(--rim-orange);
+}
+
+.arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.dot-wave {
+  background-image: radial-gradient(rgba(255, 77, 18, 0.42) 1.35px, transparent 1.35px);
+  background-size: 14px 14px;
+}
+
+.ascii-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.portrait-vermilion {
+  filter: brightness(0.9) contrast(1.08) saturate(0.84)
+    drop-shadow(0 0 28px rgba(255, 77, 18, 0.28));
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .portrait-vermilion,
+.portrait-vermilion:hover {
+  filter: brightness(0.98) contrast(1.06) saturate(0.98)
+    drop-shadow(0 0 38px rgba(255, 77, 18, 0.45));
+  transform: scale(1.02);
+}
+
+.about-metallic-text {
+  background: linear-gradient(180deg, #ff7a3d 0%, #ff4d12 45%, #8a2300 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

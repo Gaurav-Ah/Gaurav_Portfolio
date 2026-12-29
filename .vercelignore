@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+*.zip
+stitch_portfolio_website_replica
+Gemini_Generated_Image_*.png
+src/components/Navbar.jsx
+src/components/TiltCard.jsx
