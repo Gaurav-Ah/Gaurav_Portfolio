@@ -1,3 +1,5 @@
+import krishimintPreview from '../assets/krishimint-preview.webp';
+
 export const ROLE_MATCH_FILTERS = [
   { id: 'all', label: 'All' },
   { id: 'ai-ml', label: 'AI & ML' },
@@ -13,6 +15,7 @@ export const PROJECTS = [
     roles: ['ai-ml'],
     title: 'KrishiMint',
     subtitle: 'AI Farmer-Worker Matching Platform',
+    previewImage: krishimintPreview,
     metrics: ['Agentic AI', 'n8n + LLM', 'Jan 2026'],
     simpleStory: {
       problem: 'Farmers struggle to find reliable farm workers with the right skills on time.',
@@ -24,6 +27,16 @@ export const PROJECTS = [
       'AI-powered workforce platform that intelligently matches farmers with suitable workers based on skills, location, availability, and crop requirements.',
     role: 'AI & Automation Developer',
     links: [
+      {
+        label: 'Live App ↗',
+        href: 'https://krishimentt.gauravahire1122.workers.dev',
+        variant: 'accent',
+      },
+      {
+        label: 'Backend API ↗',
+        href: 'https://krishimentt1-api.onrender.com/api/',
+        variant: 'ghost',
+      },
       { label: 'GitHub', href: 'https://github.com/Gaurav-Ah', variant: 'ghost' },
     ],
   },

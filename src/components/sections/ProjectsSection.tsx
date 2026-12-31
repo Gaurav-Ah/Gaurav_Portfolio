@@ -25,6 +25,23 @@ const ProjectCard = memo(function ProjectCard({
         className="pointer-events-none absolute inset-x-0 top-0 h-[1px] rim-orange z-20"
       />
 
+      {project.previewImage && (
+        <div className="relative aspect-video w-full overflow-hidden border-b border-white/[0.08] bg-[#08080A]">
+          <img
+            src={project.previewImage}
+            alt={`${project.title} preview`}
+            width={1200}
+            height={675}
+            loading="lazy"
+            className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#121215] via-transparent to-transparent opacity-60"
+          />
+        </div>
+      )}
+
       <div className="border-b border-white/[0.08] px-5 py-3 flex items-center justify-between gap-2 bg-white/[0.02]">
         <div className="flex items-center gap-2 min-w-0">
           <span className="font-mono text-xs text-[#FF4D12] font-semibold">{project.num}</span>

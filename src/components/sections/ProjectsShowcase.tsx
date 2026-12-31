@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
+import krishimintPreview from '../../assets/krishimint-preview.webp';
 import { PROJECTS } from '../../data/projects';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
 import { SPRING_TILT, VIEWPORT_ONCE } from '../../lib/motion';
@@ -42,7 +43,14 @@ function LaptopMockupCard() {
         <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#FF4D12]">
           FEATURED BUILD // 01
         </span>
-        <span className="font-mono text-[10px] text-[#9A9A9E]">KRISHIMINT</span>
+        <a
+          href="https://krishimentt.gauravahire1122.workers.dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-[10px] text-[#9A9A9E] hover:text-[#FF4D12] transition-colors"
+        >
+          KRISHIMINT LIVE ↗
+        </a>
       </div>
 
       <div className="perspective-1200 flex items-center justify-center my-2">
@@ -54,22 +62,29 @@ function LaptopMockupCard() {
           }
           className="w-full max-w-md"
         >
-          <div className="rounded-t-xl border border-white/15 bg-[#0A0A0C] p-4 shadow-[0_20px_40px_rgba(0,0,0,0.85)]">
-            <div className="flex items-center gap-1.5 mb-3">
+          <div className="rounded-t-xl border border-white/15 bg-[#0A0A0C] p-2.5 shadow-[0_20px_40px_rgba(0,0,0,0.85)]">
+            <div className="flex items-center gap-1.5 mb-2 px-1">
               <span className="w-2 h-2 rounded-full bg-[#FF4D12]" />
               <span className="w-2 h-2 rounded-full bg-white/25" />
               <span className="w-2 h-2 rounded-full bg-white/15" />
-              <span className="ml-2 font-mono text-[9px] text-[#9A9A9E]">krishimint.ai</span>
+              <span className="ml-2 font-mono text-[9px] text-[#9A9A9E] truncate">
+                krishimentt.gauravahire1122.workers.dev
+              </span>
             </div>
-            <div className="rounded-lg border border-white/10 bg-gradient-to-br from-[#1A0D08] to-[#08080A] p-4">
-              <p className="font-mono text-[10px] text-[#FF4D12] mb-1">AGENTIC AI WORKFORCE</p>
-              <h4 className="font-display text-base font-bold text-[#F5F5F4]">
-                🌿 KrishiMint Matching Engine
-              </h4>
-              <p className="text-[11px] text-[#9A9A9E] mt-1">
-                Autonomous farmer-worker matching via n8n workflows &amp; LLM reasoning.
-              </p>
-            </div>
+            <a
+              href="https://krishimentt.gauravahire1122.workers.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block rounded-lg overflow-hidden border border-white/10 aspect-video bg-[#08080A]"
+            >
+              <img
+                src={krishimintPreview}
+                alt="KrishiMint Live Dashboard"
+                width={1200}
+                height={675}
+                className="w-full h-full object-cover object-top hover:scale-[1.02] transition-transform duration-300"
+              />
+            </a>
           </div>
           <div className="h-3 mx-auto w-[104%] -ml-[2%] rounded-b-xl bg-gradient-to-b from-white/20 to-white/5 border-x border-b border-white/15" />
         </motion.div>
