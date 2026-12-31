@@ -63,7 +63,7 @@ export default function Hero({ introDone = true, onOpenAi }: HeroProps) {
 
           <MaskedText delay={0.12} ready={introDone} className="mt-4">
             <p className="font-mono text-xs text-[#9A9A9E]">
-              GAURAV A. AHIRE &middot; KKWIEER (7.48 CGPA)
+              GAURAV A. AHIRE &middot; KKWIEER, NASHIK
             </p>
           </MaskedText>
         </div>

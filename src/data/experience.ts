@@ -1,5 +1,3 @@
-import { CGPA_VALUE } from './profile';
-
 export const TIMELINE_ENTRIES = [
   {
     period: 'FEB 2026',
@@ -36,7 +34,7 @@ export const EDUCATION = [
     title: 'B.Tech – AI & Data Science',
     institution: 'K. K. Wagh Institute of Engineering Education & Research, Nashik',
     period: '2023–Present',
-    score: `CGPA: ${CGPA_VALUE}`,
+    score: 'Pursuing',
   },
   {
     title: 'HSC Board (Class 12th)',

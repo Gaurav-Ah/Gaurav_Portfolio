@@ -1,6 +1,5 @@
 import { useRef } from 'react';
 import { motion, useScroll, useSpring, useReducedMotion } from 'motion/react';
-import { CGPA_VALUE } from '../../data/profile';
 import { SKILL_RINGS } from '../../data/skills';
 import { TIMELINE_ENTRIES } from '../../data/experience';
 import { SPRING_SCROLL, VIEWPORT_ONCE } from '../../lib/motion';
@@ -123,10 +122,10 @@ export default function ExperienceSection() {
         <div className="lg:col-span-3 flex flex-col gap-4">
           <div className="rounded-2xl border border-white/[0.08] bg-[rgba(18,18,21,0.86)] p-6">
             <div className="font-condensed font-black text-6xl text-[#F5F5F4] leading-none">
-              {CGPA_VALUE}
+              1
             </div>
             <p className="font-mono text-[11px] text-[#9A9A9E] mt-2 uppercase tracking-wider">
-              B.Tech CGPA (KKWIEER)
+              Industry Internship (Cognifyz)
             </p>
           </div>
 

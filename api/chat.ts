@@ -1,4 +1,4 @@
-import { CGPA_VALUE, CONTACT_DATA, ABOUT_SECTION_DATA } from '../src/data/profile';
+import { CONTACT_DATA, ABOUT_SECTION_DATA } from '../src/data/profile';
 import { PROJECTS } from '../src/data/projects';
 import { TIMELINE_ENTRIES, EDUCATION } from '../src/data/experience';
 import { GITHUB_USERNAME, LEETCODE_USERNAME, HACKERRANK_USERNAME } from '../src/data/codingStats';
@@ -23,7 +23,7 @@ If asked for unverified metrics, dates, salary expectations, or private details 
 
 Profile:
 - Name: Gaurav A. Ahire
-- Education: ${EDUCATION[0].title} @ ${EDUCATION[0].institution} (${EDUCATION[0].period}, ${CGPA_VALUE} CGPA)
+- Education: ${EDUCATION[0].title} @ ${EDUCATION[0].institution} (${EDUCATION[0].period})
 - Focus: ${ABOUT_SECTION_DATA.bioUpper}
 - Coding Handles: GitHub (${GITHUB_USERNAME}), LeetCode (${LEETCODE_USERNAME}), HackerRank (${HACKERRANK_USERNAME})
 - Contact: ${CONTACT_DATA.email} | ${CONTACT_DATA.phone} | ${CONTACT_DATA.location}

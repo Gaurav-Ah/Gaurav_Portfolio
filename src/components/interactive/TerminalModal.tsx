@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Terminal, X } from 'lucide-react';
-import { ABOUT_SECTION_DATA, CGPA_VALUE, CONTACT_DATA } from '../../data/profile';
+import { ABOUT_SECTION_DATA, CONTACT_DATA } from '../../data/profile';
 import { PROJECTS } from '../../data/projects';
 import { SKILL_RINGS } from '../../data/skills';
 import { TIMELINE_ENTRIES, EDUCATION } from '../../data/experience';
@@ -12,7 +12,6 @@ const COMMAND_LIST = [
   'projects',
   'skills',
   'experience',
-  'cgpa',
   'contact',
   'resume',
   'clear',
@@ -35,12 +34,10 @@ function runCliCommand(rawCmd: string): string {
       return TIMELINE_ENTRIES.map(
         (t) => `[${t.period}] ${t.title} — ${t.role}\n  ${t.detail}`
       ).join('\n\n');
-    case 'cgpa':
-      return `${CGPA_VALUE} / 10 (${EDUCATION[0].title} @ KKWIEER)`;
     case 'contact':
       return `Email: ${CONTACT_DATA.email}\nPhone: ${CONTACT_DATA.phone}\nLocation: ${CONTACT_DATA.location}`;
     case 'resume':
-      return `Education: ${EDUCATION[0].title} (${EDUCATION[0].period}) · ${CGPA_VALUE} CGPA`;
+      return `Education: ${EDUCATION[0].title} (${EDUCATION[0].period})`;
     default:
       return `Command not found: "${cmd}". Type "help" to see available commands.`;
   }
@@ -175,7 +172,7 @@ export default function TerminalModal({
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Type 'help', 'cgpa', 'projects'..."
+                placeholder="Type 'help', 'projects', 'skills'..."
                 className="flex-1 bg-transparent text-[#F5F5F4] placeholder-[#9A9A9E]/60 focus:outline-none"
               />
             </form>

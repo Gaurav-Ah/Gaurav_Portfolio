@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { MessageSquareCode, X, Send } from 'lucide-react';
 import gauravAvatar from '../../assets/gaurav-avatar.webp';
-import { AI_TWIN_STARTERS, CGPA_VALUE, CONTACT_DATA } from '../../data/profile';
+import { AI_TWIN_STARTERS, CONTACT_DATA } from '../../data/profile';
 import { PROJECTS } from '../../data/projects';
 import { TIMELINE_ENTRIES, EDUCATION } from '../../data/experience';
 
@@ -11,7 +11,7 @@ function buildMockPortfolioReply(query: string): string {
 
   if (q.includes('30s') || q.includes('summarize') || q.includes('who is')) {
     return (
-      `Gaurav A. Ahire is a final-year B.Tech (AI & Data Science) student at K. K. Wagh Institute, Nashik (CGPA: ${CGPA_VALUE}), graduating in 2027.\n\n` +
+      `Gaurav A. Ahire is a final-year B.Tech (AI & Data Science) student at K. K. Wagh Institute, Nashik, graduating in 2027.\n\n` +
       `He builds autonomous agentic AI workflows, high-throughput data engineering pipelines (Zomato DE Pipeline with AWS S3, Snowflake, dbt & Airflow), and FastAPI / Spring Boot backend APIs — backed by a Data Analysis Internship at Cognifyz Technologies (Feb 2026).`
     );
   }
@@ -43,7 +43,7 @@ function buildMockPortfolioReply(query: string): string {
   }
 
   return (
-    `I'm Gaurav's AI Twin! Ask me about his B.Tech AI & Data Science background (${CGPA_VALUE} CGPA), projects (KrishiMint, Placementor, CareConnect, Data Pipelines), Cognifyz internship, or contact details.`
+    `I'm Gaurav's AI Twin! Ask me about his B.Tech AI & Data Science background, projects (KrishiMint, Placementor, CareConnect, Data Pipelines), Cognifyz internship, or contact details.`
   );
 }
 
@@ -232,7 +232,7 @@ export default function AiTwinDrawer({
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask about projects, skills, or CGPA..."
+                placeholder="Ask about projects, skills, or experience..."
                 className="flex-1 bg-transparent text-xs text-[#F5F5F4] placeholder-[#9A9A9E]/60 focus:outline-none"
               />
               <button
